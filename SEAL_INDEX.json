@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e455r-stopping-rule-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/",
+   "decision_id": "fd_4985b868ff734d97b7263791",
+   "ip_flagged": 0,
+   "merkle_root": "792c7eca820e175ec3163ca2ccee9eed47176bf24419f69687c122d3d12a16e5",
+   "seal_label": "OMEGA-000000724",
+   "seal_number": 724,
+   "sealed_at": "2026-11-28T12:44:13Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e455r_offline.py: exit 0 \u00b7 37/37 checks passed"
+  }
+ }
+}
